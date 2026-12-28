@@ -299,5 +299,53 @@
       "link_label": "researchmapで詳細を見る",
       "url": "https://researchmap.jp/morikawa.reika/presentations/41787703"
     }
+  ],
+  "teaching": [
+    {
+      "year": "2026年9月〜",
+      "institution": "成城大学",
+      "course": "WRDⅡ<RE> — 観る調査・聴く調査",
+      "description": "社会調査の方法を、実際に観察し、インタビューを行うことを通して学ぶ演習です。身近な社会空間での非参与観察や、他者の経験や語りを聴く調査に取り組みます。調査計画から記録、分析、小論文の執筆、相互コメントまで、研究の一連の過程を実践し、日常の「当たり前」を問い直す力を身につけます。",
+      "link_label": "researchmapで詳細を見る",
+      "url": "https://researchmap.jp/morikawa.reika/teaching_experience/55296443"
+    },
+    {
+      "year": "2026年9月〜",
+      "institution": "関東学院大学",
+      "course": "社会学入門（理論）",
+      "description": "社会学の基本的な理論を通して、私たちの生活が社会の仕組みや歴史といかに結び付いているかを考える授業です。マックス・ウェーバーなどの社会学者を手がかりに、権力・規範・社会構造・アイデンティティを学びます。植民地主義、戦後の引き揚げ、「中国残留日本人」、国境を越える移動や戦争の記憶といった事例を、映像や資料、レポートを通じて考察します。",
+      "link_label": "researchmapで詳細を見る",
+      "url": "https://researchmap.jp/morikawa.reika/teaching_experience/55296433"
+    },
+    {
+      "year": "2026年度秋学期",
+      "institution": "関東学院大学",
+      "course": "ジェンダー論",
+      "description": "性別をめぐる「当たり前」を問い直し、ジェンダー規範と社会構造の関係を考える授業です。フェミニズムの歴史、家族と家事労働、男女の賃金格差、メディア表象、男性性、インセル、戦争とジェンダーなどを扱います。映画『82年生まれ、キム・ジヨン』や新聞記事、統計、文献などを教材に、ジェンダーが階層・民族・国籍などと交差する問題について議論します。"
+    },
+    {
+      "year": "2026年4月〜",
+      "institution": "関東学院大学",
+      "course": "社会学入門（現代社会の諸問題）",
+      "description": "身近なニュースや現代社会の出来事を出発点に、何が社会問題とされるのか、なぜ私たちが特定の出来事を問題として認識するのかを考える授業です。メディア、権力、社会的規範、ジェンダー、エスニシティ、アイデンティティ、戦争の記憶や証言などを手がかりに、個人の経験と社会の構造を結び付けて考える視点を養います。",
+      "link_label": "researchmapで詳細を見る",
+      "url": "https://researchmap.jp/morikawa.reika/teaching_experience/53294354"
+    },
+    {
+      "year": "2026年4月〜",
+      "institution": "成城大学",
+      "course": "コミュニケーション講義Ⅸ「メディアとジェンダー」",
+      "description": "ニュース、テレビ番組、広告、SNSなど、日常的に接するメディアとジェンダーの関係を考える授業です。ジャニーズ性加害問題の報道、ジェンダー規範をめぐる広告の炎上、性暴力の告発と報道、「中国残留婦人」のメディア表象などを取り上げます。具体的な記事や映像の分析とディスカッションを通して、メディアがどのように社会の「事実」や「当事者像」を形づくるのかを検討します。",
+      "link_label": "researchmapで詳細を見る",
+      "url": "https://researchmap.jp/morikawa.reika/teaching_experience/53294308"
+    },
+    {
+      "year": "2025年11月",
+      "institution": "神戸学院大学",
+      "course": "東アジア地政学（ゲスト講師）",
+      "description": "2025年11月にゲスト講師として担当しました。",
+      "link_label": "researchmapで詳細を見る",
+      "url": "https://researchmap.jp/morikawa.reika/teaching_experience/51908653"
+    }
   ]
 }
